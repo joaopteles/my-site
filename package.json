@@ -144,5 +144,8 @@
     "presets": [
       "react-app"
     ]
+  },
+  "resolutions": {
+    "handlebars": "4.7.10"
   }
 }
